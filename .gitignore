@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+.env
+*.env.local
+
+data/backups/
+data/sessions/
+data/vector_store/
+data/vector_store_test/
+data/player_config.json
+
+*.faiss
